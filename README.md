@@ -1,4 +1,4 @@
-# Info materiale x study caruccio
+# Informatic - materiale x study caruccio
 
 questa repository raccoglie tutto il materiale relativo al mio percorso di studio di informatica.
 
